@@ -94,7 +94,7 @@ I'm a Data Engineer passionate about designing and building scalable data pipeli
 
 - 💼 LinkedIn: [Narender Singh](https://www.linkedin.com/in/narender-singh-kadian/)
 - 💻 HackerRank: [ndr_singh61](https://www.hackerrank.com/profile/ndr_singh61)
-- 🐙 GitHub: [Explore my repositories](https://github.com/YOUR_GITHUB_USERNAME)
+- 🐙 GitHub: - [Explore My Repositories](https://github.com/ndrsingh-61)
 
 ---
 
