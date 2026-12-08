@@ -1,8 +1,14 @@
-&#x20;\<div align="center">   \<img src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" width="250" height="180" /> \</div>
+<!-- Profile Header -->
 
-\<h1 align="center">Hi, I'm Narender Singh 👋\</h1> \<h3 align="center">Azure Data Engineer | Databricks | PySpark | SQL ☁️\</h3>
+<p align="center">   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="250" alt="Coding animation"/> </p>
 
----
+<h1 align="center">Hi, I'm Narender Singh 👋</h1>
+
+<h3 align="center">Azure Data Engineer | Databricks | PySpark | SQL ☁️</h3>
+
+<p align="center">
+  Building scalable data pipelines and modern cloud data solutions.
+</p>
 
 ## 👨‍💻 About Me
 
