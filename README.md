@@ -41,21 +41,17 @@ I'm a Data Engineer passionate about designing and building scalable data pipeli
 
 ## 🛠️ Technologies & Tools
 
-**Cloud & Data Engineering**
+### ☁️ Cloud & Data Engineering
 
-\<p align="left">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg)" width="45" title="Microsoft Azure"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/databricks/databricks-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/databricks/databricks-original.svg)" width="45" title="Databricks"/>   \<img src="[https://www.vectorlogo.zone/logos/apache_spark/apache_spark-icon.svg](https://www.vectorlogo.zone/logos/apache_spark/apache_spark-icon.svg)" width="45" title="Apache Spark"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg)" width="45" title="Python"/> \</p>
+<p align="left"> <img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg)" width="50" alt="Azure"/> <img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/databricks/databricks-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/databricks/databricks-original.svg)" width="50" alt="Databricks"/> <img src="[https://www.vectorlogo.zone/logos/apache_spark/apache_spark-icon.svg](https://www.vectorlogo.zone/logos/apache_spark/apache_spark-icon.svg)" width="50" alt="Spark"/> <img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg)" width="50" alt="Python"/> </p>
 
-**Databases & Analytics**
+### 🗄️ Databases & Analytics
 
-\<p align="left">   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg)" width="45" title="SQL Server"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg)" width="45" title="MySQL"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg)" width="45" title="PostgreSQL"/>   \<img src="[https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg](https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg)" width="45" title="Power BI"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg)" width="45" title="Pandas"/> \</p>
+<p align="left"> <img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg)" width="50" alt="MySQL"/> <img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg)" width="50" alt="PostgreSQL"/> <img src="[https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg](https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg)" width="50" alt="Power BI"/> </p>
 
-**Development Tools**
+### 💻 Development Tools
 
-\<p align="left">
-&#x20; \<img src="[https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg](https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg)" width="45" title="Git"/>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg)" width="45" title="GitHub"/>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg)" width="45" title="Jupyter"/>
-\</p>
+<p align="left"> <img src="[https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg](https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg)" width="50" alt="Git"/> <img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg)" width="50" alt="GitHub"/> <img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg)" width="50" alt="Jupyter"/> </p>
 
 ---
 
@@ -70,16 +66,19 @@ I'm a Data Engineer passionate about designing and building scalable data pipeli
 
 ## 📊 GitHub Stats
 
-\<div align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165"/>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165"/>
-\</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ndrsingh-61&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ndrsingh-61&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</p>
 
 ---
 
 ## 🤝 Let's Connect
 
-- 💼 LinkedIn: www.linkedin.com/in/narender-singh-kadian
+- 💼 LinkedIn: [Narender Singh](https://www.linkedin.com/in/narender-singh-kadian/)
 - 💻 HackerRank: [ndr_singh61](https://www.hackerrank.com/profile/ndr_singh61)
 - 🐙 GitHub: [Explore my repositories](https://github.com/YOUR_GITHUB_USERNAME)
 
@@ -93,10 +92,10 @@ I'm a Data Engineer passionate about designing and building scalable data pipeli
 
 ---
 
-\<div align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=120\&section=footer)"/>
-\</div>
+<div align="center">
+&#x20; <img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=120\&section=footer)"/>
+</div>
 
-\<div align="center">
+<div align="center">
 &#x20; ⭐ Thanks for visiting my profile! Let's build something amazing with data.
-\</div>
+</div>
